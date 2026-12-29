@@ -6,7 +6,7 @@
 uint16_t Q;
 
 static int8_t next(FILE * input) {
-    char c;
+    int c;
     while((c = getc(input)) != EOF) {
         Q++;
         if(c == ' ' || c == '\n' || c == '\t')
